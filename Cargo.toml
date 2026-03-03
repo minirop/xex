@@ -1,10 +1,10 @@
 [package]
 name = "xex"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "Read the PE file inside a .xex file transparently"
 license = "MIT"
-repository = "https://github.com/coconutbird/portex"
+repository = "https://github.com/minirop/xex"
 readme = "README.md"
 keywords = ["pe", "portable-executable", "xbox360", "xex"]
 categories = ["parsing", "development-tools"]

@@ -61,7 +61,7 @@ impl XexFile {
             real_position += block_zero;
         }
 
-        let reader = FileReader::open("default.xex")?;
+        let reader = FileReader::open(filename)?;
         let mut headers = PEHeaders::read_from(&reader, 0x2000)?;
 
         for header in headers.section_headers.iter_mut() {
